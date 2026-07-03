@@ -1,0 +1,497 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2228F0D89F3AC030BCCB19CE /* VitaminTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B547BE5A450828CD44EFCFC9 /* VitaminTrackerApp.swift */; };
+		2A48691D21F4D00032C68225 /* TodayViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A187BE58E4505FB7DDC0B290 /* TodayViewModel.swift */; };
+		322774E71F7EF8EC74C3E390 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E592267067D0309EE423D71B /* ContentView.swift */; };
+		3B9BA2AF15FEAF87232BCCBA /* Supplement.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC7E8C10B7914D43097458E7 /* Supplement.swift */; };
+		4219B87617E0F1AFF791AC29 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6716AA23AA361C496F6983BC /* NotificationManager.swift */; };
+		490095F7A5B4A1AE53DFA567 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9EBD1106A0E183EFC7C318CC /* Assets.xcassets */; };
+		524469A5222791707F7703C9 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F82A9C51871699463AEEB68 /* SettingsView.swift */; };
+		58DAF83DD6D7C25C421A4795 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB18E7405842EFD86A10EDF5 /* TodayView.swift */; };
+		595A3465B13DE833F67F4DB3 /* SupplementRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFCFA0016B5F1389D8B9FB83 /* SupplementRowView.swift */; };
+		5EAE332F6A5AC26E7207FFE7 /* Date+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E0F4D1B0627EC94562F33A8 /* Date+Extensions.swift */; };
+		6038F73CE4BAB66E9F1E3C65 /* DataTransferService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8B2D98F1026EF29EFD97749 /* DataTransferService.swift */; };
+		68610B44489B72B6F0DD6D52 /* StatCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F36A204EF15415F09C37AA2 /* StatCard.swift */; };
+		68814B25FD4F73C2E358A9DD /* SupplementManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E62D388C4D5578E002661CA4 /* SupplementManagementView.swift */; };
+		6C1A93C53E681E505DE0B33D /* StatisticsCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFB15071D0C4F66DBE5B9E38 /* StatisticsCalculator.swift */; };
+		6FC7B3A2BC248A50432852F6 /* SectionHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAAC048D68DFE90CE5FC609A /* SectionHeader.swift */; };
+		80D3EAD295794A198D96E66C /* ProgressRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC4CF4CF94817D5D88A8BCF5 /* ProgressRing.swift */; };
+		8D0B011D2B38FB2B946C07B5 /* StatisticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3FA9A9E0AE6159DEAE059BF /* StatisticsViewModel.swift */; };
+		950407E12413AE8B56B763E5 /* CalendarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 942AFD2AE8F239E5EC378A8E /* CalendarViewModel.swift */; };
+		A2B99734A907B8C555A071C5 /* DayDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14DF73FC83B46E5A93E0D649 /* DayDetailView.swift */; };
+		B8465D3865D39D10FBDB40FE /* IntakeRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 212315E4DFAB53F0D9129A29 /* IntakeRecord.swift */; };
+		C83D492DFFE7C8FFAA3D3DE3 /* CalendarDayCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C73F324A5D048DE5253B226 /* CalendarDayCell.swift */; };
+		C90087B820E1AB6C7F76427D /* SupplementViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23F5832C06AD0570C188C87D /* SupplementViewModel.swift */; };
+		C90A2B996518A4B205780961 /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE5AA2154AD1C2877DAB1CDA /* Enums.swift */; };
+		DD5830C94F1DF1F57BCFCA57 /* AddEditSupplementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B258D3CA8D55D38A7007965 /* AddEditSupplementView.swift */; };
+		E2B7432CCA01D2D84CDD1756 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FB7E2BDCD1B8A7CE3164202 /* CalendarView.swift */; };
+		E6744B34BB6C61B9597206FD /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 686D6D4F72757FFA9CB9B6AF /* StatisticsView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		14DF73FC83B46E5A93E0D649 /* DayDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayDetailView.swift; sourceTree = "<group>"; };
+		1F82A9C51871699463AEEB68 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		212315E4DFAB53F0D9129A29 /* IntakeRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntakeRecord.swift; sourceTree = "<group>"; };
+		23F5832C06AD0570C188C87D /* SupplementViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupplementViewModel.swift; sourceTree = "<group>"; };
+		3E0F4D1B0627EC94562F33A8 /* Date+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Extensions.swift"; sourceTree = "<group>"; };
+		44F01782FFABD1E8938372B9 /* Vitamin Tracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Vitamin Tracker.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		4F36A204EF15415F09C37AA2 /* StatCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatCard.swift; sourceTree = "<group>"; };
+		517C4BB505DCF2F8BCC669B9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		6716AA23AA361C496F6983BC /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		686D6D4F72757FFA9CB9B6AF /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		6B258D3CA8D55D38A7007965 /* AddEditSupplementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddEditSupplementView.swift; sourceTree = "<group>"; };
+		8C73F324A5D048DE5253B226 /* CalendarDayCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarDayCell.swift; sourceTree = "<group>"; };
+		8FB7E2BDCD1B8A7CE3164202 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		942AFD2AE8F239E5EC378A8E /* CalendarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarViewModel.swift; sourceTree = "<group>"; };
+		9EBD1106A0E183EFC7C318CC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A187BE58E4505FB7DDC0B290 /* TodayViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayViewModel.swift; sourceTree = "<group>"; };
+		AC7E8C10B7914D43097458E7 /* Supplement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Supplement.swift; sourceTree = "<group>"; };
+		B547BE5A450828CD44EFCFC9 /* VitaminTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VitaminTrackerApp.swift; sourceTree = "<group>"; };
+		BB18E7405842EFD86A10EDF5 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		BC4CF4CF94817D5D88A8BCF5 /* ProgressRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressRing.swift; sourceTree = "<group>"; };
+		BFB15071D0C4F66DBE5B9E38 /* StatisticsCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsCalculator.swift; sourceTree = "<group>"; };
+		CE5AA2154AD1C2877DAB1CDA /* Enums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enums.swift; sourceTree = "<group>"; };
+		E592267067D0309EE423D71B /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E62D388C4D5578E002661CA4 /* SupplementManagementView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupplementManagementView.swift; sourceTree = "<group>"; };
+		E8B2D98F1026EF29EFD97749 /* DataTransferService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataTransferService.swift; sourceTree = "<group>"; };
+		EFCFA0016B5F1389D8B9FB83 /* SupplementRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupplementRowView.swift; sourceTree = "<group>"; };
+		F3FA9A9E0AE6159DEAE059BF /* StatisticsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsViewModel.swift; sourceTree = "<group>"; };
+		FAAC048D68DFE90CE5FC609A /* SectionHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SectionHeader.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		023B154630CE70F5A1E59BEE /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				E8B2D98F1026EF29EFD97749 /* DataTransferService.swift */,
+				6716AA23AA361C496F6983BC /* NotificationManager.swift */,
+				BFB15071D0C4F66DBE5B9E38 /* StatisticsCalculator.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		536C2641A592A0D5068E4AAA /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				3E0F4D1B0627EC94562F33A8 /* Date+Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		6F41B61C5C41CE09689CB419 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CE5AA2154AD1C2877DAB1CDA /* Enums.swift */,
+				212315E4DFAB53F0D9129A29 /* IntakeRecord.swift */,
+				AC7E8C10B7914D43097458E7 /* Supplement.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7BD0700AE169E2437DC6C1C8 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				8C73F324A5D048DE5253B226 /* CalendarDayCell.swift */,
+				BC4CF4CF94817D5D88A8BCF5 /* ProgressRing.swift */,
+				FAAC048D68DFE90CE5FC609A /* SectionHeader.swift */,
+				4F36A204EF15415F09C37AA2 /* StatCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		99B40958D9C27D099F320391 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				942AFD2AE8F239E5EC378A8E /* CalendarViewModel.swift */,
+				F3FA9A9E0AE6159DEAE059BF /* StatisticsViewModel.swift */,
+				23F5832C06AD0570C188C87D /* SupplementViewModel.swift */,
+				A187BE58E4505FB7DDC0B290 /* TodayViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		9FAB8768BC257658BE1F6E3C /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				1F82A9C51871699463AEEB68 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		A71D18FEC8486B8061966805 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				44F01782FFABD1E8938372B9 /* Vitamin Tracker.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AE58D15DDE20731F0CFA6EF3 /* Today */ = {
+			isa = PBXGroup;
+			children = (
+				EFCFA0016B5F1389D8B9FB83 /* SupplementRowView.swift */,
+				BB18E7405842EFD86A10EDF5 /* TodayView.swift */,
+			);
+			path = Today;
+			sourceTree = "<group>";
+		};
+		B4C1789F5C20DB199FF30651 /* Stats */ = {
+			isa = PBXGroup;
+			children = (
+				686D6D4F72757FFA9CB9B6AF /* StatisticsView.swift */,
+			);
+			path = Stats;
+			sourceTree = "<group>";
+		};
+		C9C45DDBFF92BDC095CD67CB /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E592267067D0309EE423D71B /* ContentView.swift */,
+				D58A33A885054A3F5366FAB1 /* Calendar */,
+				7BD0700AE169E2437DC6C1C8 /* Components */,
+				9FAB8768BC257658BE1F6E3C /* Settings */,
+				B4C1789F5C20DB199FF30651 /* Stats */,
+				F459912950AB4780748AA8AD /* Supplement */,
+				AE58D15DDE20731F0CFA6EF3 /* Today */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		CABD8561896C57CB9D49CF72 = {
+			isa = PBXGroup;
+			children = (
+				E470594EB2FE0D91FF8C224C /* VitaminTracker */,
+				A71D18FEC8486B8061966805 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D58A33A885054A3F5366FAB1 /* Calendar */ = {
+			isa = PBXGroup;
+			children = (
+				8FB7E2BDCD1B8A7CE3164202 /* CalendarView.swift */,
+				14DF73FC83B46E5A93E0D649 /* DayDetailView.swift */,
+			);
+			path = Calendar;
+			sourceTree = "<group>";
+		};
+		E470594EB2FE0D91FF8C224C /* VitaminTracker */ = {
+			isa = PBXGroup;
+			children = (
+				9EBD1106A0E183EFC7C318CC /* Assets.xcassets */,
+				517C4BB505DCF2F8BCC669B9 /* Info.plist */,
+				B547BE5A450828CD44EFCFC9 /* VitaminTrackerApp.swift */,
+				536C2641A592A0D5068E4AAA /* Extensions */,
+				6F41B61C5C41CE09689CB419 /* Models */,
+				023B154630CE70F5A1E59BEE /* Services */,
+				99B40958D9C27D099F320391 /* ViewModels */,
+				C9C45DDBFF92BDC095CD67CB /* Views */,
+			);
+			path = VitaminTracker;
+			sourceTree = "<group>";
+		};
+		F459912950AB4780748AA8AD /* Supplement */ = {
+			isa = PBXGroup;
+			children = (
+				6B258D3CA8D55D38A7007965 /* AddEditSupplementView.swift */,
+				E62D388C4D5578E002661CA4 /* SupplementManagementView.swift */,
+			);
+			path = Supplement;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		99900BC952598D2BE589B29D /* VitaminTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1C63B225B6DD9980060B0920 /* Build configuration list for PBXNativeTarget "VitaminTracker" */;
+			buildPhases = (
+				F0F2768CBB7D3046A37593AD /* Sources */,
+				F97B6A521500D0825C9BE1E6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VitaminTracker;
+			packageProductDependencies = (
+			);
+			productName = VitaminTracker;
+			productReference = 44F01782FFABD1E8938372B9 /* Vitamin Tracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2B9CC24FF9D0D7C4CD0ABEC7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = ABAE1F417CAE7B0BCFB5A2CA /* Build configuration list for PBXProject "VitaminTracker" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CABD8561896C57CB9D49CF72;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A71D18FEC8486B8061966805 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				99900BC952598D2BE589B29D /* VitaminTracker */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F97B6A521500D0825C9BE1E6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				490095F7A5B4A1AE53DFA567 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F0F2768CBB7D3046A37593AD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DD5830C94F1DF1F57BCFCA57 /* AddEditSupplementView.swift in Sources */,
+				C83D492DFFE7C8FFAA3D3DE3 /* CalendarDayCell.swift in Sources */,
+				E2B7432CCA01D2D84CDD1756 /* CalendarView.swift in Sources */,
+				950407E12413AE8B56B763E5 /* CalendarViewModel.swift in Sources */,
+				322774E71F7EF8EC74C3E390 /* ContentView.swift in Sources */,
+				6038F73CE4BAB66E9F1E3C65 /* DataTransferService.swift in Sources */,
+				5EAE332F6A5AC26E7207FFE7 /* Date+Extensions.swift in Sources */,
+				A2B99734A907B8C555A071C5 /* DayDetailView.swift in Sources */,
+				C90A2B996518A4B205780961 /* Enums.swift in Sources */,
+				B8465D3865D39D10FBDB40FE /* IntakeRecord.swift in Sources */,
+				4219B87617E0F1AFF791AC29 /* NotificationManager.swift in Sources */,
+				80D3EAD295794A198D96E66C /* ProgressRing.swift in Sources */,
+				6FC7B3A2BC248A50432852F6 /* SectionHeader.swift in Sources */,
+				524469A5222791707F7703C9 /* SettingsView.swift in Sources */,
+				68610B44489B72B6F0DD6D52 /* StatCard.swift in Sources */,
+				6C1A93C53E681E505DE0B33D /* StatisticsCalculator.swift in Sources */,
+				E6744B34BB6C61B9597206FD /* StatisticsView.swift in Sources */,
+				8D0B011D2B38FB2B946C07B5 /* StatisticsViewModel.swift in Sources */,
+				3B9BA2AF15FEAF87232BCCBA /* Supplement.swift in Sources */,
+				68814B25FD4F73C2E358A9DD /* SupplementManagementView.swift in Sources */,
+				595A3465B13DE833F67F4DB3 /* SupplementRowView.swift in Sources */,
+				C90087B820E1AB6C7F76427D /* SupplementViewModel.swift in Sources */,
+				58DAF83DD6D7C25C421A4795 /* TodayView.swift in Sources */,
+				2A48691D21F4D00032C68225 /* TodayViewModel.swift in Sources */,
+				2228F0D89F3AC030BCCB19CE /* VitaminTrackerApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		91F0A044BE213D405B3E7743 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = U9TT7ZQ894;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VitaminTracker/Info.plist;
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "Vitamin Tracker 需要访问日历以记录每日服用情况。";
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vitamintracker;
+				PRODUCT_NAME = "Vitamin Tracker";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BCC632C0839B0450E17D8D9D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vitamintracker.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		DE0B82BFFB076C202925AF1C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vitamintracker.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		ED1FA4F9F59C324AAB2ECFCA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = U9TT7ZQ894;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VitaminTracker/Info.plist;
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "Vitamin Tracker 需要访问日历以记录每日服用情况。";
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vitamintracker;
+				PRODUCT_NAME = "Vitamin Tracker";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1C63B225B6DD9980060B0920 /* Build configuration list for PBXNativeTarget "VitaminTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91F0A044BE213D405B3E7743 /* Debug */,
+				ED1FA4F9F59C324AAB2ECFCA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		ABAE1F417CAE7B0BCFB5A2CA /* Build configuration list for PBXProject "VitaminTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BCC632C0839B0450E17D8D9D /* Debug */,
+				DE0B82BFFB076C202925AF1C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2B9CC24FF9D0D7C4CD0ABEC7 /* Project object */;
+}

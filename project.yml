@@ -1,0 +1,34 @@
+name: VitaminTracker
+options:
+  bundleIdPrefix: com.vitamintracker
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "15.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    PRODUCT_BUNDLE_IDENTIFIER: com.vitamintracker.app
+
+targets:
+  VitaminTracker:
+    type: application
+    platform: iOS
+    sources:
+      - VitaminTracker
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: "YES"
+        PRODUCT_NAME: "Vitamin Tracker"
+        DEVELOPMENT_TEAM: ""
+        CURRENT_PROJECT_VERSION: "1"
+        MARKETING_VERSION: "1.0.0"
+    info:
+      path: VitaminTracker/Info.plist
+      properties:
+        LSRequiresIPhoneOS: true
+        UILaunchStoryboardName: ""
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSCalendarsUsageDescription: "Vitamin Tracker 需要访问日历以记录每日服用情况。"
